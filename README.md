@@ -144,17 +144,3 @@ prosody-probing/
 ├── requirements.txt
 └── README.md
 ```
-
----
-
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{yourname2025prosody,
-  title={What Does BERT Know About Prosody?},
-  author={Your Name},
-  year={2025}
-}
-```
